@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "location": "Floresta Amazônica",
+    "condition": "Umidade elevada e temperatura estável",
+    "isActive": true,
+    "lastUpdate": "05/12/2025 14:32",
+    "description": "Monitoramento normal."
+  },
+  {
+    "id": 2,
+    "location": "Pantanal",
+    "condition": "Risco de incêndio moderado",
+    "isActive": false,
+    "lastUpdate": "04/12/2025 18:10",
+    "description": "Manutenção necessária."
+  }
+]

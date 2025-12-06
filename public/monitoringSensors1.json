@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "name": "Sensor de Umidade A1",
+    "type": "Umidade",
+    "status": "Ativo"
+  },
+  {
+    "id": 2,
+    "name": "Sensor de Temperatura A2",
+    "type": "Temperatura",
+    "status": "Ativo"
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "name": "Sensor de Fumaça P1",
+    "type": "Fumaça",
+    "status": "Em manutenção"
+  },
+  {
+    "id": 2,
+    "name": "Sensor de Temperatura P2",
+    "type": "Temperatura",
+    "status": "Ativo"
+  }
+]
